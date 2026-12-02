@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-02T19:47:23Z",
+  "generated_at": "2026-12-02T20:18:23Z",
   "ea_build": "v1.25-news",
   "symbol": "XAUUSD.",
-  "bid": 3661.43, "ask": 3661.52,
-  "balance": 9529.97, "equity": 9532.57,
-  "plan_generated_at": "2026-12-02T18:40:00Z",
+  "bid": 3665.04, "ask": 3665.13,
+  "balance": 9529.97, "equity": 9514.52,
+  "plan_generated_at": "2026-12-02T19:42:00Z",
   "today": { "closed_pl": -464.94, "trades_opened": 4, "consec_losses": 2 },
   "positions": [
-    { "ticket": 1261847867, "setup": "GPEA N 2026-12-02-sell-36", "type": "sell", "volume": 0.05, "open_price": 3662.04, "open_time": "2026-12-02T19:16:22Z", "sl": 3690.00, "tp": 3612.00, "initial_sl": 3690.00, "profit": 2.60, "r_now": 0.02, "sl_at_or_past_be": false }
+    { "ticket": 1261847867, "setup": "GPEA N 2026-12-02-sell-36", "type": "sell", "volume": 0.05, "open_price": 3662.04, "open_time": "2026-12-02T19:16:22Z", "sl": 3690.00, "tp": 3612.00, "initial_sl": 3690.00, "profit": -15.45, "r_now": -0.11, "sl_at_or_past_be": false }
   ],
   "pendings": [
     { "ticket": 1261847868, "setup": "GPEA N 2026-12-02-sell-37", "type": "sell_limit", "volume": 0.01, "price": 3698.00, "sl": 3726.00, "tp": 3648.00 }
