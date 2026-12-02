@@ -1,17 +1,16 @@
 {
-  "generated_at": "2026-12-02T19:16:22Z",
+  "generated_at": "2026-12-02T19:47:23Z",
   "ea_build": "v1.25-news",
   "symbol": "XAUUSD.",
-  "bid": 3662.04, "ask": 3662.13,
-  "balance": 9529.97, "equity": 9529.52,
+  "bid": 3661.43, "ask": 3661.52,
+  "balance": 9529.97, "equity": 9532.57,
   "plan_generated_at": "2026-12-02T18:40:00Z",
   "today": { "closed_pl": -464.94, "trades_opened": 4, "consec_losses": 2 },
   "positions": [
-    { "ticket": 1261847867, "setup": "GPEA N 2026-12-02-sell-36", "type": "sell", "volume": 0.05, "open_price": 3662.04, "open_time": "2026-12-02T19:16:22Z", "sl": 3690.00, "tp": 3612.00, "initial_sl": 3690.00, "profit": -0.45, "r_now": -0.00, "sl_at_or_past_be": false }
+    { "ticket": 1261847867, "setup": "GPEA N 2026-12-02-sell-36", "type": "sell", "volume": 0.05, "open_price": 3662.04, "open_time": "2026-12-02T19:16:22Z", "sl": 3690.00, "tp": 3612.00, "initial_sl": 3690.00, "profit": 2.60, "r_now": 0.02, "sl_at_or_past_be": false }
   ],
   "pendings": [
-    { "ticket": 1261847868, "setup": "GPEA N 2026-12-02-sell-37", "type": "sell_limit", "volume": 0.01, "price": 3698.00, "sl": 3726.00, "tp": 3648.00 },
-    { "ticket": 1261847867, "setup": "GPEA N 2026-12-02-sell-36", "type": "sell_limit", "volume": 0.05, "price": 3662.00, "sl": 3690.00, "tp": 3612.00 }
+    { "ticket": 1261847868, "setup": "GPEA N 2026-12-02-sell-37", "type": "sell_limit", "volume": 0.01, "price": 3698.00, "sl": 3726.00, "tp": 3648.00 }
   ],
   "last_action": "07:45Z 🎯 ย้าย TP #1261721825 3548.00 → 3573.00 — ข้อ B — กำแพงเดียวกัน (ฐาน 3571 เด้ง 2 ครั้ง 02:00Z/03:00Z) อยู่ก่อนเป้าเดิม 3548 → ดึง TP เข้ามา 3573 (3573 > 3548 = ดึงเข้า) ห่างราคา 36.4 >= 4 · ไม่ cut ตามข้อ C: r_now = (3597.05-3609.445)/27.95 = -0.44 เข้าเงื่อนไขแค่ 1 ใน 3 — ① แท่ง H1 ที่ปิดแล้ว 06:00Z ปิด 3608.39 สูงกว่า zone_high+3 = 3607 จริง แต่ ② ADX H1 22.24 < 25 และ Summary H1 = Sell ไม่ใช่ Strong buy ③ bias รอบนี้ยัง short เหมือนเดิม เงินใหญ่ neutral ไม่กลับข้าง → ปล่อยให้ SL 3625 ทำงาน"
 }
