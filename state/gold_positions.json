@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-02T11:04:23Z",
+  "generated_at": "2026-12-02T11:32:41Z",
   "ea_build": "v1.25-news",
   "symbol": "XAUUSD.",
-  "bid": 3627.20, "ask": 3627.29,
-  "balance": 9725.69, "equity": 9725.69,
+  "bid": 3636.37, "ask": 3636.46,
+  "balance": 9725.69, "equity": 9725.06,
   "plan_generated_at": "2026-12-02T10:41:00Z",
-  "today": { "closed_pl": -269.22, "trades_opened": 2, "consec_losses": 1 },
-  "positions": [],
-  "pendings": [
-    { "ticket": 1261755627, "setup": "GPEA L 2026-12-02-sell-36", "type": "sell_limit", "volume": 0.07, "price": 3636.00, "sl": 3664.00, "tp": 3586.00 }
+  "today": { "closed_pl": -269.22, "trades_opened": 3, "consec_losses": 1 },
+  "positions": [
+    { "ticket": 1261755627, "setup": "GPEA L 2026-12-02-sell-36", "type": "sell", "volume": 0.07, "open_price": 3636.04, "open_time": "2026-12-02T11:32:41Z", "sl": 3664.00, "tp": 3586.00, "initial_sl": 3664.00, "profit": -0.63, "r_now": -0.02, "sl_at_or_past_be": false }
   ],
+  "pendings": [],
   "last_action": "07:45Z 🎯 ย้าย TP #1261721825 3548.00 → 3573.00 — ข้อ B — กำแพงเดียวกัน (ฐาน 3571 เด้ง 2 ครั้ง 02:00Z/03:00Z) อยู่ก่อนเป้าเดิม 3548 → ดึง TP เข้ามา 3573 (3573 > 3548 = ดึงเข้า) ห่างราคา 36.4 >= 4 · ไม่ cut ตามข้อ C: r_now = (3597.05-3609.445)/27.95 = -0.44 เข้าเงื่อนไขแค่ 1 ใน 3 — ① แท่ง H1 ที่ปิดแล้ว 06:00Z ปิด 3608.39 สูงกว่า zone_high+3 = 3607 จริง แต่ ② ADX H1 22.24 < 25 และ Summary H1 = Sell ไม่ใช่ Strong buy ③ bias รอบนี้ยัง short เหมือนเดิม เงินใหญ่ neutral ไม่กลับข้าง → ปล่อยให้ SL 3625 ทำงาน"
 }
