@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-03T19:51:25Z",
+  "generated_at": "2026-12-03T20:22:25Z",
   "ea_build": "v1.25-news",
   "symbol": "XAUUSD.",
-  "bid": 3762.72, "ask": 3762.81,
-  "balance": 9385.13, "equity": 9508.93,
+  "bid": 3752.37, "ask": 3752.46,
+  "balance": 9385.13, "equity": 9457.18,
   "plan_generated_at": "2026-12-03T19:41:00Z",
   "today": { "closed_pl": -160.98, "trades_opened": 4, "consec_losses": 0 },
   "positions": [
-    { "ticket": 1262075403, "setup": "GPEA N 2026-12-03-buy-374", "type": "buy", "volume": 0.05, "open_price": 3737.96, "open_time": "2026-12-03T16:59:30Z", "sl": 3710.00, "tp": 3766.40, "initial_sl": 3710.00, "profit": 123.80, "r_now": 0.89, "sl_at_or_past_be": false }
+    { "ticket": 1262075403, "setup": "GPEA N 2026-12-03-buy-374", "type": "buy", "volume": 0.05, "open_price": 3737.96, "open_time": "2026-12-03T16:59:30Z", "sl": 3710.00, "tp": 3766.40, "initial_sl": 3710.00, "profit": 72.05, "r_now": 0.52, "sl_at_or_past_be": false }
   ],
   "pendings": [
     { "ticket": 1262092217, "setup": "GPEA E 2026-12-03-sell-37", "type": "sell_limit", "volume": 0.03, "price": 3772.00, "sl": 3798.00, "tp": 3726.00 },
