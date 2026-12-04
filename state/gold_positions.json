@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-04T03:23:25Z",
+  "generated_at": "2026-12-04T03:54:25Z",
   "ea_build": "v1.25-news",
   "symbol": "XAUUSD.",
-  "bid": 3693.33, "ask": 3693.42,
+  "bid": 3690.54, "ask": 3690.63,
   "balance": 9245.33, "equity": 9245.33,
   "plan_generated_at": "2026-12-04T02:41:30Z",
   "today": { "closed_pl": -139.80, "trades_opened": 0, "consec_losses": 1 },
